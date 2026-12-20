@@ -1,0 +1,6 @@
+Options -Indexes
+<FilesMatch "^(\.env|LEEME\.md|MATRIZ_IMAGENES\.csv)$">
+Require all denied
+</FilesMatch>
+RewriteEngine On
+RewriteRule ^(includes|config|database)/ - [F,L,NC]
