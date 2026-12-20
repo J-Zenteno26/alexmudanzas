@@ -130,7 +130,7 @@ unset($_SESSION['review_flash'], $_SESSION['review_flash_type']);
  <button type="submit" class="btn blue">Enviar opinión para revisión →</button>
  <p class="review-hint">No se publica automáticamente. La información se usa únicamente para gestionar tu opinión.</p>
  </form>
- <?php else: ?><p class="review-setup">Las evaluaciones se habilitarán cuando se configure PostgreSQL. La web y las cotizaciones por WhatsApp siguen funcionando normalmente.</p><?php endif; ?>
+ <?php else: ?><p class="review-setup">Aún no hay evaluaciones</p><?php endif; ?>
  <?php if ($reviewFeedback): ?><p class="review-feedback" role="status" data-result="<?= e($reviewFeedbackType) ?>"><?= e($reviewFeedback) ?></p><?php endif; ?>
  </div>
 </section>
