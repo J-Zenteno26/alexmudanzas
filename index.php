@@ -21,9 +21,22 @@ unset($_SESSION['review_flash'], $_SESSION['review_flash_type']);
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mudanzas y fletes en Concepción y la Región del Biobío. Traslado de muebles, artículos, cajas, mercadería y productos con atención directa por WhatsApp.">
+<meta name="description" content="Fletes y mudanzas en Concepción y Coronel, Región del Biobío. Traslado de muebles, mercadería y artículos. Solicita tu cotización por WhatsApp.">
 <meta name="theme-color" content="#173dd1">
-<title>Alex Mudanzas y Fletes | San Pedro de la Paz, Biobío</title>
+<title>Fletes y Mudanzas en Concepción y Coronel | Alex</title>
+<link rel="canonical" href="https://alexmudanzasyfletes.cl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Alex Mudanzas y Fletes">
+<meta property="og:title" content="Fletes y Mudanzas en Concepción y Coronel | Alex">
+<meta property="og:description" content="Traslado de muebles, artículos y mercadería en Concepción y Coronel. Cotiza directamente por WhatsApp desde nuestra web.">
+<meta property="og:url" content="https://alexmudanzasyfletes.cl/">
+<meta property="og:image" content="https://alexmudanzasyfletes.cl/assets/img/hero.webp">
+<meta property="og:image:alt" content="Camión de Alex Mudanzas y Fletes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fletes y Mudanzas en Concepción y Coronel | Alex">
+<meta name="twitter:description" content="Cotiza tu flete o mudanza desde nuestra web y envía la solicitud por WhatsApp.">
+<meta name="twitter:image" content="https://alexmudanzasyfletes.cl/assets/img/hero.webp">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
